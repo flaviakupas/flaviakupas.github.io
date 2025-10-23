@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crie seu Currículo e Design Profissional</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    input, textarea, select, button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    button {
+      background-color: #0077cc;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005fa3;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Crie seu Currículo, Logotipo ou Anúncio Profissional</h1>
+    <p>Eu crio para você — rápido, bonito e por um preço justo 💼</p>
+  </header>
+
+  <main>
+    <h2>Peça seu serviço</h2>
+    <form action="https://formspree.io/f/SEU_CODIGO_AQUI" method="POST">
+      <label>Nome:</label>
+      <input type="text" name="nome" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Tipo de serviço:</label>
+      <select name="servico" required>
+        <option value="">Selecione...</option>
+        <option value="curriculo">Criação de Currículo</option>
+        <option value="logotipo">Criação de Logotipo</option>
+        <option value="anuncio">Criação de Anúncio/Propaganda</option>
+      </select>
+
+      <label>Descrição do que você precisa:</label>
+      <textarea name="mensagem" rows="5" placeholder="Explique o que você precisa..."></textarea>
+
+      <button type="submit">Enviar pedido</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 Seu Nome | Serviços Criativos</p>
+  </footer>
+</body>
+</html>
